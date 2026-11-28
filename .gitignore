@@ -33,3 +33,18 @@ backend/uploads/
 
 # Sauvegardes locales
 sauvegardes/
+
+# Fichiers temporaires Vim
+*.swp
+*.swo
+*.swn
+.*.sw?
+
+# Anciennes configurations conservées localement
+*.avant-*
+*.bak
+*.old
+
+# Secrets Kubernetes exportés localement
+*-secret.yaml
+*-secrets.yaml
